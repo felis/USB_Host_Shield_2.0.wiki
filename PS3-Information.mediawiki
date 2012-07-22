@@ -14,10 +14,8 @@ The datastream sent by the PS3 Controller and some explanation can be found at t
 
 == USB ==
 For information about the PS3 Controller USB communication protocol see the following links:
-
-[http://www.circuitsathome.com/mcu/ps3-and-wiimote-game-controllers-on-the-arduino-host-shield-part-1 PS3 and Wiimote Game Controllers on the Arduino Host Shield: Part 1]
-
-[http://wiki.ps2dev.org/ps3:hardware:sixaxis ps3:hardware:sixaxis]
+* [http://www.circuitsathome.com/mcu/ps3-and-wiimote-game-controllers-on-the-arduino-host-shield-part-1 PS3 and Wiimote Game Controllers on the Arduino Host Shield: Part 1]
+* [http://wiki.ps2dev.org/ps3:hardware:sixaxis ps3:hardware:sixaxis]
 
 Pitch and roll of the Dualshock 3 controller can be calculated using the 3-axis accelerometer inside. See this guide for information:
 http://blog.tkjelectronics.dk/2011/06/guide-gyro-and-accelerometer-kalman-filtering-with-the-arduino/
@@ -26,7 +24,7 @@ And here is the link for the [http://www.kionix.com/sites/default/files/KXPA4-20
 
 For information about the HID protocol, see the following [http://www.usb.org/developers/devclass_docs/HID1_11.pdf link] page 48. See under "Get_Report Request" and " Set_Report Request" which are the commands used for the PS3 controller. For further details see this [http://www.perisoft.net/engineer/usb_20.pdf link] under "9.3 USB Device Requests".
 
-The [https://github.com/TKJElectronics/USB_Host_Shield_2.0/blob/master/PS3USB.cpp source code] for the USB library can be found at the github repository. An example can be found as well: [https://github.com/TKJElectronics/USB_Host_Shield_2.0/blob/master/examples/PS3/PS3USB/PS3USB.ino PS3USB.ino].
+The [https://github.com/felis/USB_Host_Shield_2.0/blob/master/PS3USB.cpp source code] for the USB library can be found at the github repository. An example can be found as well: [https://github.com/felis/USB_Host_Shield_2.0/blob/master/examples/PS3/PS3USB/PS3USB.ino PS3USB.ino].
 
 == Bluetooth ==
 The HCI ACL Data Packet has the following structure:
@@ -67,7 +65,7 @@ See this [https://www.bluetooth.org/docman/handlers/DownloadDoc.ashx?doc_id=7108
 I used this program to sniff the Bluetooth Commands sent from my mac: [http://blog.tkjelectronics.dk/wp-content/uploads/PacketLogger.app_.zip PacketLogger.app]. It is developed by apple, so it is mac only! If you are on a mac, this is what the program decoded: [http://blog.tkjelectronics.dk/wp-content/uploads/PS3Controller_Protocol.pklg_.zip PS3Controller_Protocol.pklg]
 
 
-The Protocol and Service Multiplexor (PSM) used by the L2CAP Protocol (HID_Control and HID_Interrupt), are defined here: https://www.bluetooth.org/Technical/AssignedNumbers/logical_link.htm.
+The Protocol and Service Multiplexor (PSM) used by the L2CAP Protocol (HID_Control and HID_Interrupt), are defined here: [http://www.bluetooth.org/Technical/AssignedNumbers/logical_link.htm http://www.bluetooth.org/Technical/AssignedNumbers/logical_link.htm].
 
 ==Hardware==
 You will need the following hardware for it to work:
@@ -84,7 +82,7 @@ A Bluetooth a dongle which supports bluetooth version 2.0+EDR - these dongle are
 * [http://www.microcenter.com/single_product_results.phtml?product_id=0296751 http://www.microcenter.com/single_product_results.phtml?product_id=0296751]
 
 The USB Host Shield from [http://www.circuitsathome.com/ Circuitsathome]:
-[http://www.circuitsathome.com/products-page/arduino-shields/usb-host-shield-2-0-for-arduino/ USB Host Shield 2.0 for Arduino] or Sparkfun: [http://www.sparkfun.com/products/9947 http://www.sparkfun.com/products/9947].
+[http://www.circuitsathome.com/products-page/arduino-shields/usb-host-shield-2-0-for-arduino/ USB Host Shield 2.0 for Arduino].
 
 Or the smaller Shield for the [http://arduino.cc/it/Main/ArduinoBoardProMini Arduino Pro Mini]:
 [http://www.circuitsathome.com/products-page/arduino-shields/usb-host-shield-for-arduino-pro-mini USB Host Shield for Arduino Pro Mini].
@@ -94,12 +92,12 @@ An Arduino board - tested with Arduino Duemilanove, Arduino Uno, Arduino Leonard
 And of couse a Playstation controller. 
 
 This unoriginal controller is confirmed to work too:
-[http://www.ebay.co.uk/itm/DUAL-SHOCK-WIRELESS-SIX-AXIS-BLUETOOTH-CONTROLLER-PS3-JOY-PAD-PLAY-STATION-/220945520080?pt=UK_Controllers_Attachments&hash=item33716115d0#ht_1937wt_1189 http://www.ebay.co.uk/itm/DUAL-SHOCK-WIRELESS-SIX-AXIS-BLUETOOTH-CONTROLLER-PS3-JOY-PAD-PLAY-STATION-/220945520080?pt=UK_Controllers_Attachments&hash=item33716115d0#ht_1937wt_1189]
+* [http://www.ebay.co.uk/itm/DUAL-SHOCK-WIRELESS-SIX-AXIS-BLUETOOTH-CONTROLLER-PS3-JOY-PAD-PLAY-STATION-/220945520080?pt=UK_Controllers_Attachments&hash=item33716115d0#ht_1937wt_1189 http://www.ebay.co.uk/itm/DUAL-SHOCK-WIRELESS-SIX-AXIS-BLUETOOTH-CONTROLLER-PS3-JOY-PAD-PLAY-STATION-/220945520080?pt=UK_Controllers_Attachments&hash=item33716115d0#ht_1937wt_1189]
 
 ==Setting the BT Address on your PS3 Controller==
 In order to use your Playstation controller you have to set the Bluetooth address of the dongle internally to your PS3 Controller. This can be achieved by plugging the controller in via USB and letting the library set it automatically.
 
-'''NB''': To obtain the address you have to plug in the bluetooth dongle before connecting the controller, or alternatively you could set it in code like so: https://github.com/TKJElectronics/USB_Host_Shield_2.0/blob/master/examples/PS3/PS3BT/PS3BT.ino#L11
+'''NB''': To obtain the address you have to plug in the bluetooth dongle before connecting the controller, or alternatively you could set it in code like so: https://github.com/felis/USB_Host_Shield_2.0/blob/master/examples/PS3/PS3BT/PS3BT.ino#L11
 
 If you are using the USB Host Shield from Sparkfun, you might have to connect an external powersupply to set the bluetooth address to the controller.
 
@@ -110,7 +108,7 @@ The two additional controllers are also supported.
 The Navigation controller, works identically to the original Dualshock 3 controller, but it doesn't feature rumble, LED's, accelerometer and gyro functionality. The great thing about it though is due to it's small formfactor, it can be used with one hand, which makes it ideal for a remote control for a robot.
 
 The Motion controller works a bit different than the Navigation and the Dualshock 3 controller, as it doesn't need a special command before it's starts sending data to the host, but unfortunately one can not read the buttons via USB, only via bluetooth.
-Another difference, is that all the commands to the controller are sent via the HID Interrupt channel, and not the HID Control channel as the Dualshock 3 and Navigation controller. It also use a DATA output request instead of a set output report request. For more information, see the [https://github.com/TKJElectronics/USB_Host_Shield_2.0/blob/master/PS3BT.cpp source code].
+Another difference, is that all the commands to the controller are sent via the HID Interrupt channel, and not the HID Control channel as the Dualshock 3 and Navigation controller. It also use a DATA output request instead of a set output report request. For more information, see the [https://github.com/felis/USB_Host_Shield_2.0/blob/master/PS3BT.cpp source code].
 
 The Bluetooth protocol can been seen in this log: [http://wiki.tinyclr.com/images/0/0d/PS3Move.pklg PS3Move.pklg].
 
