@@ -124,11 +124,6 @@ For more information visit these sites:
 
 [[http://www.copenhagengamecollective.org/unimove/]]
 
-==Still to Come==
-Might work on enabling support for multiple controllers.
-
-Maybe also try to use the 9DOF inside the Motion Controller for something useful.
-
 ==Video Demonstration==
 Here is a video of my balancing robot which uses the library for remote control:
 
