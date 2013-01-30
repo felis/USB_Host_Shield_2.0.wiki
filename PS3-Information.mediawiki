@@ -80,8 +80,8 @@ A Bluetooth a dongle which supports bluetooth version 2.0+EDR - these dongle are
 * [http://www.microcenter.com/single_product_results.phtml?product_id=0279381]
 * [http://www.microcenter.com/single_product_results.phtml?product_id=0387794]
 * [http://www.microcenter.com/single_product_results.phtml?product_id=0296751]
-* [http://www.amazon.com/dp/B000JFHA6I/ref=pe_175190_21431760_3p_M3T1_ST1_dp_1]
-* [http://www.ebay.com/itm/ws/eBayISAPI.dll?ViewItem&item=270530316739]
+* [http://www.amazon.com/dp/B000JFHA6I/ref=pe_175190_21431760_3p_M3T1_ST1_dp_1 HDE ® 2.4GHz Bluetooth v2.0 Dongle Adapter]
+* [http://www.ebay.com/itm/ws/eBayISAPI.dll?ViewItem&item=270530316739 BELKIN Bluetooth 2.0 + EDR USB Adapter]
 
 The USB Host Shield from [http://www.circuitsathome.com/ Circuitsathome]:
 [http://www.circuitsathome.com/products-page/arduino-shields/usb-host-shield-2-0-for-arduino/ USB Host Shield 2.0 for Arduino].
