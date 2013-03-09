@@ -1,5 +1,3 @@
-* [[PS3 Information]]
-
 # Dongles confirmed to work with the Bluetooth libraries:
 
 * <http://www.ebay.com/itm/220704691620?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_1477wt_1189>
