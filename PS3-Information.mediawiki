@@ -70,7 +70,7 @@ The Protocol and Service Multiplexor (PSM) used by the L2CAP Protocol (HID_Contr
 ==Hardware==
 You will need the following hardware for it to work:
 
-A Bluetooth a dongle which supports bluetooth version 2.0+EDR. A list of dongle that are confirmed to work can be found at the wiki main page: [https://github.com/felis/USB_Host_Shield_2.0/wiki]
+A Bluetooth a dongle which supports bluetooth version 2.0+EDR. A list of dongle that are confirmed to work can be found at this wiki page: [https://github.com/felis/USB_Host_Shield_2.0/wiki/Bluetooth-dongles]
 
 The USB Host Shield from [http://www.circuitsathome.com/ Circuitsathome]:
 [http://www.circuitsathome.com/products-page/arduino-shields/usb-host-shield-2-0-for-arduino/ USB Host Shield 2.0 for Arduino].
