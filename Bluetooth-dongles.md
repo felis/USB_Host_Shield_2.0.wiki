@@ -1,0 +1,13 @@
+# Dongles confirmed to work with the Bluetooth libraries:
+Here is a list of Bluetooth dongles that are confirmed to work with the library. Feel free to open up an [issue](https://github.com/felis/USB_Host_Shield_2.0/issues), if you got a dongle that works, so we can put it on the list.
+
+* <http://www.ebay.com/itm/220704691620?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_1477wt_1189>
+* <http://www.ebay.com/itm/320869717301?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_2973wt_1189>
+* <http://www.ebay.com/itm/250537500254?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_4377wt_956>
+* <http://www.ebay.com/itm/200468994562?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_2636wt_1189>
+* <http://www.ebay.com/itm/110847675498?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_1966wt_1732>
+* <http://www.microcenter.com/single_product_results.phtml?product_id=0279381>
+* <http://www.microcenter.com/single_product_results.phtml?product_id=0387794>
+* <http://www.microcenter.com/single_product_results.phtml?product_id=0296751>
+* [HDE ® 2.4GHz Bluetooth v2.0 Dongle Adapter](http://www.amazon.com/dp/B000JFHA6I/ref=pe_175190_21431760_3p_M3T1_ST1_dp_1)
+* [BELKIN Bluetooth 2.0 + EDR USB Adapter](http://www.ebay.com/itm/ws/eBayISAPI.dll?ViewItem&item=270530316739)
