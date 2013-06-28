@@ -11,4 +11,4 @@ Here is a list of Bluetooth dongles that are confirmed to work with the library.
 * <http://www.microcenter.com/single_product_results.phtml?product_id=0296751>
 * [HDE ® 2.4GHz Bluetooth v2.0 Dongle Adapter](http://www.amazon.com/dp/B000JFHA6I/ref=pe_175190_21431760_3p_M3T1_ST1_dp_1)
 * [BELKIN Bluetooth 2.0 + EDR USB Adapter](http://www.ebay.com/itm/ws/eBayISAPI.dll?ViewItem&item=270530316739)
-*<http://www.ebay.de/itm/261173305309?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649>
+* <http://www.ebay.de/itm/261173305309?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649>
