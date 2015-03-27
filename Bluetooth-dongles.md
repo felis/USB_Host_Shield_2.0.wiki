@@ -1,6 +1,7 @@
 # Dongles confirmed to work with the Bluetooth libraries:
 Here is a list of Bluetooth dongles that are confirmed to work with the library. Feel free to open up an [issue](https://github.com/felis/USB_Host_Shield_2.0/issues), if you got a dongle that works, so we can put it on the list.
 
+* Tested dongle from TKJ Electronics: <http://shop.tkjelectronics.dk/product_info.php?products_id=47>
 * <http://www.ebay.com/itm/220704691620?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_1477wt_1189>
 * <http://www.ebay.com/itm/320869717301?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_2973wt_1189>
 * <http://www.ebay.com/itm/250537500254?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_4377wt_956>
