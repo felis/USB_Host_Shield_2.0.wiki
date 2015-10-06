@@ -3,12 +3,7 @@ Here is a list of Bluetooth dongles that are confirmed to work with the library.
 
 * Tested dongle from TKJ Electronics: <http://shop.tkjelectronics.dk/product_info.php?products_id=47>
 * [Azio BTD-V201 USB Micro Bluetooth Adapter, Class 1, V2.1 + EDR](http://www.amazon.com/gp/product/B003765X38)
-* <http://www.ebay.com/itm/220704691620?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_1477wt_1189>
-* <http://www.ebay.com/itm/320869717301?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_2973wt_1189>
-* <http://www.ebay.com/itm/250537500254?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_4377wt_956>
 * <http://www.ebay.com/itm/200468994562?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_2636wt_1189>
-* <http://www.ebay.com/itm/110847675498?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649#ht_1966wt_1732>
-* <http://www.microcenter.com/single_product_results.phtml?product_id=0279381>
 * <http://www.microcenter.com/single_product_results.phtml?product_id=0387794>
 * <http://www.microcenter.com/single_product_results.phtml?product_id=0296751>
 * [HDE ® 2.4GHz Bluetooth v2.0 Dongle Adapter](http://www.amazon.com/dp/B000JFHA6I/ref=pe_175190_21431760_3p_M3T1_ST1_dp_1)
