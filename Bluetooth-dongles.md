@@ -9,7 +9,6 @@ Here is a list of Bluetooth dongles that are confirmed to work with the library.
 * [HDE ® 2.4GHz Bluetooth v2.0 Dongle Adapter](http://www.amazon.com/dp/B000JFHA6I/ref=pe_175190_21431760_3p_M3T1_ST1_dp_1)
 * [BELKIN Bluetooth 2.0 + EDR USB Adapter](http://www.ebay.com/itm/ws/eBayISAPI.dll?ViewItem&item=270530316739)
 * <http://www.ebay.de/itm/261173305309?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649>
-* [GMYLE(R) Ultra-Mini USB Micro Bluetooth 4.0 Low Energy Wireless Dongle Adapter](http://www.amazon.com/GMYLE-Bluetooth-Technology-Wireless-Broadcom/dp/B007MKMJGO)
 * [TRENDnet TBW-107UB](http://www.newegg.com/Product/Product.aspx?Item=9SIA24G1721651)
 * [BATTOP Bluetooth CSR 4.0 Dongle (CSR 8510 Chipset)](http://www.amazon.com/gp/product/B00IMALOZ0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * [TRENDnet TBW-106UB](http://www.amazon.com/TRENDnet-Bluetooth-100Meters-Compatible-TBW-106UB/dp/B002AQSTXM)
